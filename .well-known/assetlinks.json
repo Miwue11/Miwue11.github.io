@@ -1,1 +1,1 @@
-[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"io.github.miwue11.laliguilla","sha256_cert_fingerprints":["79:A2:4D:DE:00:07:04:2E:64:75:FB:84:14:39:BE:D9:27:8C:61:65:F1:82:B9:9A:1C:CB:2E:9C:F3:FE:66:64"]}]}
+[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"io.github.miwue11.laliguilla","sha256_cert_fingerprints":["79:A2:4D:DE:00:07:04:2E:64:75:FB:84:14:39:BE:D9:27:8C:61:65:F1:82:B9:9A:1C:CB:2E:9C:F3:FE:66:64"]}}]
